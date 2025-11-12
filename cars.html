@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars for Sale - Brandon Motors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">Brandon Motors</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="cars.html">Cars for Sale</a></li>
+                    <li><a href="import-services.html">Car Import Services</a></li>
+                    <li><a href="finance-trade-in.html">Finance & Trade-In</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding">
+            <div class="container">
+                <h1 class="text-center">All Cars for Sale</h1>
+                
+                <!-- Filters and Sorting Placeholder -->
+                <div class="filters-sort-bar" style="margin-bottom: 30px; padding: 15px; background-color: #f9f9f9; border-radius: 8px;">
+                    <form style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: center;">
+                        <select name="sort_by" aria-label="Sort By">
+                            <option value="">Sort By</option>
+                            <option value="price_asc">Price: Low to High</option>
+                            <option value="price_desc">Price: High to Low</option>
+                            <option value="newest">Newest Listings</option>
+                            <option value="mileage_asc">Mileage: Low to High</option>
+                        </select>
+                        <select name="brand" aria-label="Filter by Brand">
+                            <option value="">All Brands</option>
+                            <option value="toyota">Toyota</option>
+                            <option value="nissan">Nissan</option>
+                            <option value="mercedes-benz">Mercedes-Benz</option>
+                            <option value="bmw">BMW</option>
+                            <option value="subaru">Subaru</option>
+                            <option value="mazda">Mazda</option>
+                            <option value="vw">Volkswagen</option>
+                        </select>
+                        <select name="body_type" aria-label="Filter by Body Type">
+                            <option value="">All Body Types</option>
+                            <option value="suv">SUV</option>
+                            <option value="sedan">Sedan</option>
+                            <option value="hatchback">Hatchback</option>
+                            <option value="pickup">Pickup</option>
+                        </select>
+                        <button type="submit" class="btn btn-primary">Apply Filters</button>
+                        <select name="price_range" aria-label="Price Range">
+                            <option value="">Price Range</option>
+                            <option value="0-1m">KES 0 - 1M</option>
+                            <option value="1m-2m">KES 1M - 2M</option>
+                            <option value="2m-3m">KES 2M - 3M</option>
+                            <option value="3m+">KES 3M+</option>
+                        </select>
+                        <select name="year" aria-label="Year">
+                            <option value="">Year</option>
+                            <option value="2023">2023</option>
+                            <option value="2022">2022</option>
+                            <option value="2021">2021</option>
+                            <option value="2020">2020</option>
+                        </select>
+                        <select name="fuel_type" aria-label="Fuel Type">
+                            <option value="">Fuel Type</option>
+                            <option value="petrol">Petrol</option>
+                            <option value="diesel">Diesel</option>
+                            <option value="hybrid">Hybrid</option>
+                        </select>
+                    </form>
+                </div>
+
+                <div class="car-grid">
+                    <!-- Car Listing 1 -->
+                    <div class="car-card">
+                        <a href="car-details.html?car=Subaru+Forester+2019" class="car-link">
+                            <div class="car-image-container"><img src="https://i.pinimg.com/736x/91/5b/59/915b59092dba3aa5ec0515c9b8f54fc6.jpg" alt="Subaru Forester SUV on Kenyan road" class="car-image"></div>
+                            <div class="car-details">
+                                <h3 class="car-model">Subaru Forester <span class="car-year">2019</span></h3>
+                                <p class="car-price">KES 2,450,000</p>
+                                <div class="car-specs"><span class="spec-item"><i class="fas fa-tachometer-alt"></i> 78,000 km</span><span class="spec-item"><i class="fas fa-gas-pump"></i> Petrol</span><span class="spec-item"><i class="fas fa-cogs"></i> Automatic</span></div>
+                                <button class="enquire-button">View Details</button>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Car Listing 2 -->
+                    <div class="car-card">
+                        <a href="car-details.html?car=Toyota+Hilux+2020" class="car-link">
+                            <div class="car-image-container"><img src="https://i.pinimg.com/736x/ad/4c/15/ad4c15850d649beec8c780ce2dfe04f6.jpg" alt="Toyota Hilux pickup parked in Nairobi street" class="car-image"></div>
+                            <div class="car-details">
+                                <h3 class="car-model">Toyota Hilux <span class="car-year">2020</span></h3>
+                                <p class="car-price">KES 4,200,000</p>
+                                <div class="car-specs"><span class="spec-item"><i class="fas fa-tachometer-alt"></i> 90,000 km</span><span class="spec-item"><i class="fas fa-gas-pump"></i> Diesel</span><span class="spec-item"><i class="fas fa-cogs"></i> Manual</span></div>
+                                <button class="enquire-button">View Details</button>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Car Listing 3 -->
+                    <div class="car-card sold">
+                        <a href="car-details.html?car=Mercedes+C-Class+2018" class="car-link">
+                            <div class="car-image-container"><img src="https://images.unsplash.com/photo-1617469767050-14e269a4726c?q=80&w=2070" alt="Mercedes C-Class sedan in a car lot" class="car-image">
+                                <div class="sold-banner">Sold</div>
+                            </div>
+                            <div class="car-details">
+                                <h3 class="car-model">Mercedes C-Class <span class="car-year">2018</span></h3>
+                                <p class="car-price">KES 3,950,000</p>
+                                <div class="car-specs"><span class="spec-item"><i class="fas fa-tachometer-alt"></i> 65,000 km</span><span class="spec-item"><i class="fas fa-gas-pump"></i> Petrol</span><span class="spec-item"><i class="fas fa-cogs"></i> Automatic</span></div>
+                                <button class="enquire-button">View Details</button>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Car Listing 4 -->
+                    <div class="car-card">
+                        <a href="car-details.html?car=BMW+X5+2019" class="car-link">
+                            <div class="car-image-container"><img src="https://images.unsplash.com/photo-1555353540-64586b5e4256?q=80&w=2070" alt="BMW X5 luxury SUV in sunlight" class="car-image"></div>
+                            <div class="car-details">
+                                <h3 class="car-model">BMW X5 <span class="car-year">2019</span></h3>
+                                <p class="car-price">KES 6,800,000</p>
+                                <div class="car-specs"><span class="spec-item"><i class="fas fa-tachometer-alt"></i> 55,000 km</span><span class="spec-item"><i class="fas fa-gas-pump"></i> Diesel</span><span class="spec-item"><i class="fas fa-cogs"></i> Automatic</span></div>
+                                <button class="enquire-button">View Details</button>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Car Listing 5 -->
+                    <div class="car-card">
+                        <a href="car-details.html?car=Mazda+Demio+2017" class="car-link">
+                            <div class="car-image-container"><img src="https://images.unsplash.com/photo-1551501419-cb31c8a050cf?q=80&w=1974" alt="Mazda Demio hatchback in city background" class="car-image"></div>
+                            <div class="car-details">
+                                <h3 class="car-model">Mazda Demio <span class="car-year">2017</span></h3>
+                                <p class="car-price">KES 1,350,000</p>
+                                <div class="car-specs"><span class="spec-item"><i class="fas fa-tachometer-alt"></i> 88,000 km</span><span class="spec-item"><i class="fas fa-gas-pump"></i> Petrol</span><span class="spec-item"><i class="fas fa-cogs"></i> Automatic</span></div>
+                                <button class="enquire-button">View Details</button>
+                            </div>
+                        </a>
+                    </div>
+                    <!-- Car Listing 6 -->
+                    <div class="car-card">
+                        <a href="car-details.html?car=Toyota+Hiace+2018" class="car-link">
+                            <div class="car-image-container"><img src="https://images.unsplash.com/photo-1599499963992-73a7a63351a4?q=80&w=1932" alt="Toyota Hiace van near industrial area" class="car-image"></div>
+                            <div class="car-details">
+                                <h3 class="car-model">Toyota Hiace <span class="car-year">2018</span></h3>
+                                <p class="car-price">KES 2,900,000</p>
+                                <div class="car-specs"><span class="spec-item"><i class="fas fa-tachometer-alt"></i> 110,000 km</span><span class="spec-item"><i class="fas fa-gas-pump"></i> Diesel</span><span class="spec-item"><i class="fas fa-cogs"></i> Manual</span></div>
+                                <button class="enquire-button">View Details</button>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <button class="btn btn-secondary">Load More Cars</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column"><h3>Brandon Motors</h3><p>Your Trusted Car Dealer in Kenya.</p><div class="social-links"><a href="https://facebook.com/brandonmotors" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://instagram.com/brandonmotors" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://tiktok.com/brandonmotors" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a></div></div>
+                <div class="footer-column"><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="cars.html">Cars for Sale</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="import-services.html">Import Services</a></li><li><a href="finance-trade-in.html">Finance & Trade-In</a></li><li><a href="sell-your-car.html">Sell Your Car</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+                <div class="footer-column"><h3>Contact Us</h3><p><i class="fas fa-map-marker-alt"></i> Nairobi Office Location</p><p><i class="fas fa-phone"></i> <a href="tel:0707664166">0707664166</a></p><p><i class="fas fa-envelope"></i> <a href="mailto:brandon.motors@outlook.com">brandon.motors@outlook.com</a></p><p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/254707664166" target="_blank">WhatsApp Chat</a></p></div>
+                <div class="footer-column"><h3>Office Hours</h3><p>Mon–Sat: 8am–6pm</p><p>Sun: Closed</p></div>
+            </div>
+            <div class="footer-bottom"><p class="copyright">Copyright © 2025 Brandon Motors. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <a href="https://wa.me/254707664166" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <script src="script.js"></script>
+</body>
+</html>

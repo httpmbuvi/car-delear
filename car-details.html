@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Details - Brandon Motors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        /* Specific styles for car-details page */
+        .car-details-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .car-gallery {
+            flex: 2;
+            min-width: 300px;
+        }
+        .car-info {
+            flex: 1;
+            min-width: 280px;
+        }
+        .main-car-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .thumbnail-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+            gap: 10px;
+        }
+        .thumbnail-gallery img {
+            width: 100%;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 5px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: border-color 0.2s ease;
+        }
+        .thumbnail-gallery img:hover {
+            border-color: var(--accent-color);
+        }
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        .specs-table th, .specs-table td {
+            border: 1px solid var(--border-color);
+            padding: 10px;
+            text-align: left;
+        }
+        .specs-table th {
+            background-color: var(--secondary-color);
+            font-weight: 600;
+        }
+        .car-actions {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .social-share {
+            margin-top: 20px;
+            display: flex;
+            gap: 15px;
+        }
+        .social-share a {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+        .social-share a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo"><a href="index.html">Brandon Motors</a></div>
+            <nav class="main-nav"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="cars.html">Cars for Sale</a></li><li><a href="import-services.html">Car Import Services</a></li><li><a href="finance-trade-in.html">Finance & Trade-In</a></li><li><a href="contact.html">Contact Us</a></li></ul></nav>
+            <div class="mobile-menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding">
+            <div class="container">
+                <div class="car-details-section">
+                    <!-- Car Gallery -->
+                    <div class="car-gallery">
+                        <img src="https://i.pinimg.com/1200x/1f/8a/aa/1f8aaa5d4eb30df0e67766089e4af84d.jpg" alt="Toyota RAV4 Main" class="main-car-image" id="mainImage">
+                        <div class="thumbnail-gallery">
+                            <img src="https://i.pinimg.com/1200x/1f/8a/aa/1f8aaa5d4eb30df0e67766089e4af84d.jpg" alt="RAV4 Front View" onclick="document.getElementById('mainImage').src=this.src">
+                            <img src="https://i.pinimg.com/1200x/1f/8a/aa/1f8aaa5d4eb30df0e67766089e4af84d.jpg" alt="RAV4 Side View" onclick="document.getElementById('mainImage').src=this.src">
+                            <img src="https://i.pinimg.com/1200x/1f/8a/aa/1f8aaa5d4eb30df0e67766089e4af84d.jpg" alt="RAV4 Interior" onclick="document.getElementById('mainImage').src=this.src">
+                            <img src="https://i.pinimg.com/1200x/1f/8a/aa/1f8aaa5d4eb30df0e67766089e4af84d.jpg" alt="RAV4 Rear View" onclick="document.getElementById('mainImage').src=this.src">
+                        </div>
+                    </div>
+                    <!-- Car Info -->
+                    <div class="car-info">
+                        <h1>Toyota RAV4 2018</h1>
+                        <div class="status-tag available" style="position: static; display: inline-block; margin-bottom: 15px;">Available</div>
+                        <p class="car-price" style="font-size: 2rem;">KES 2,850,000</p>
+                        
+                        <table class="specs-table">
+                            <tbody>
+                                <tr><th>Year</th><td>2018</td></tr>
+                                <tr><th>Engine</th><td>2500cc</td></tr>
+                                <tr><th>Transmission</th><td>Automatic</td></tr>
+                                <tr><th>Fuel Type</th><td>Petrol</td></tr>
+                                <tr><th>Color</th><td>Pearl White</td></tr>
+                                <tr><th>Condition</th><td>Used</td></tr>
+                                <tr><th>Mileage</th><td>85,000 km</td></tr>
+                            </tbody>
+                        </table>
+
+                        <div class="car-actions">
+                            <a href="contact.html?service=test-drive&car=Toyota+RAV4+2018" class="btn btn-primary">Book a Test Drive</a>
+                            <a href="contact.html?car=Toyota+RAV4+2018" class="btn btn-secondary">Enquire Now</a>
+                            <a href="https://wa.me/254707664166?text=Hi,%20I'm%20interested%20in%20the%20Toyota%20RAV4%202018." target="_blank" class="btn btn-primary" style="background-color: #25d366;">WhatsApp Chat</a>
+                        </div>
+
+                        <div class="social-share">
+                            <span>Share:</span>
+                            <a href="#" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Share on Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+
+                        <p style="margin-top: 20px;"><strong>Financing available</strong> with our partners. <a href="finance-trade-in.html">Learn more</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column"><h3>Brandon Motors</h3><p>Your Trusted Car Dealer in Kenya.</p><div class="social-links"><a href="https://facebook.com/brandonmotors" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="https://instagram.com/brandonmotors" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="https://tiktok.com/brandonmotors" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a></div></div>
+                <div class="footer-column"><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="cars.html">Cars for Sale</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="import-services.html">Import Services</a></li><li><a href="finance-trade-in.html">Finance & Trade-In</a></li><li><a href="sell-your-car.html">Sell Your Car</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li></ul></div>
+                <div class="footer-column"><h3>Contact Us</h3><p><i class="fas fa-map-marker-alt"></i> Nairobi Office Location</p><p><i class="fas fa-phone"></i> <a href="tel:0707664166">0707664166</a></p><p><i class="fas fa-envelope"></i> <a href="mailto:brandon.motors@outlook.com">brandon.motors@outlook.com</a></p><p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/254707664166" target="_blank">WhatsApp Chat</a></p></div>
+                <div class="footer-column"><h3>Office Hours</h3><p>Mon–Sat: 8am–6pm</p><p>Sun: Closed</p></div>
+            </div>
+            <div class="footer-bottom"><p class="copyright">Copyright © 2025 Brandon Motors. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <a href="https://wa.me/254707664166" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <script src="script.js"></script>
+</body>
+</html>
